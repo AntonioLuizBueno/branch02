@@ -1,0 +1,133 @@
+/* LAPTOPS PREMIUM - ESTILOS ESPECÍFICOS */
+
+:root {
+    --premium-gold: #d4af37;
+    --premium-dark: #0a0a0a;
+}
+
+/* Hero Section */
+.product-hero {
+    background: var(--premium-dark);
+    color: white;
+    padding: 120px 0 80px;
+    text-align: center;
+    border-bottom: 1px solid #1a1a1a;
+}
+
+.product-hero .tag-line {
+    color: var(--primary-color);
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    display: block;
+    margin-bottom: 20px;
+}
+
+.product-hero h1 {
+    font-size: clamp(2.5rem, 5vw, 4.5rem);
+    /* Fonte responsiva */
+    font-weight: 300;
+    margin-bottom: 25px;
+    line-height: 1.1;
+}
+
+/* Grid de Especificações */
+.spec-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+    padding: 80px 20px;
+    background: #fff;
+}
+
+.spec-item {
+    text-align: center;
+    padding: 20px;
+    transition: transform 0.3s ease;
+}
+
+.spec-item:hover {
+    transform: translateY(-10px);
+}
+
+.spec-item h3 {
+    color: var(--primary-color);
+    font-size: 2.5rem;
+    font-weight: 300;
+    margin-bottom: 10px;
+}
+
+.spec-item p {
+    color: var(--gray-text);
+    font-weight: 500;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+}
+
+/* Seções de Features (Alternadas) */
+.features-container {
+    padding-bottom: 100px;
+}
+
+.premium-feature {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    padding: 100px 0;
+}
+
+.premium-feature:nth-child(even) {
+    flex-direction: row-reverse;
+}
+
+.feature-text {
+    flex: 1;
+}
+
+.feature-text h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.feature-text p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #444;
+}
+
+.feature-image {
+    flex: 1.2;
+    height: 500px;
+    background: #f0f0f0;
+    border-radius: 4px;
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+.feature-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.feature-image:hover img {
+    transform: scale(1.05);
+}
+
+/* Responsividade Básica */
+@media (max-width: 768px) {
+
+    .premium-feature,
+    .premium-feature:nth-child(even) {
+        flex-direction: column;
+        text-align: center;
+        padding: 50px 20px;
+    }
+
+    .feature-image {
+        width: 100%;
+        height: 300px;
+    }
+}
