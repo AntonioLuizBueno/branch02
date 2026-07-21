@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Só Eletrônicos | O Maior E-commerce de Tecnologia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header>
+        <div class="header-container">
+            <div class="logo">Só Eletrônicos</div>
+
+            <div class="search-bar">
+                <input type="text" id="searchInput" placeholder="Busque produtos, marcas e modelos...">
+                <button onclick="searchProduct()">🔍</button>
+            </div>
+
+            <div class="header-actions">
+                <div class="user-menu">
+                    <span>Olá, Faça seu <strong>Login</strong></span>
+                </div>
+                <div class="cart-icon" onclick="toggleCart()">
+                    🛒 <span id="cartCount">0</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- MENU DE NAVEGAÇÃO -->
+    <nav class="main-nav">
+        <ul>
+            <li><a href="#" class="highlight">🔥 OFERTAS NINJA</a></li>
+            <li><a href="#">Hardware</a></li>
+            <li><a href="#">Periféricos</a></li>
+            <li><a href="#">Computadores</a></li>
+            <li><a href="#">Smartphones</a></li>
+            <li><a href="#">Games</a></li>
+        </ul>
+    </nav>
+
+    <!-- BANNER ROTATIVO -->
+    <div class="banner-container">
+        <div class="slide active">
+            <img src="https://picsum.photos" alt="Banner 1">
+        </div>
+        <div class="slide">
+            <img src="https://picsum.photos" alt="Banner 2">
+        </div>
+        <button class="banner-btn prev" onclick="changeSlide(-1)">&#10094;</button>
+        <button class="banner-btn next" onclick="changeSlide(1)">&#10095;</button>
+    </div>
+
+    <!-- SEÇÃO OFERTAS NINJA -->
+    <main class="container">
+        <div class="section-title">
+            <h2>💥 OFERTAS NINJA</h2>
+            <div class="countdown">Termina em: <span id="timer">00:00:00</span></div>
+        </div>
+
+        <div class="products-grid" id="productsGrid">
+            <!-- Os produtos serão gerados dinamicamente via JS -->
+        </div>
+    </main>
+
+    <!-- CARRINHO LATERAL (MODAL) -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Meu Carrinho</h3>
+            <button onclick="toggleCart()">❌</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <p class="empty-cart">Seu carrinho está vazio.</p>
+        </div>
+        <div class="cart-footer">
+            <div class="total">Total: <span id="cartTotal">R$ 0,00</span></div>
+            <button class="checkout-btn" onclick="checkout()">Finalizar Compra</button>
+        </div>
+    </div>
+
+    <!-- RODAPÉ -->
+    <footer>
+        <div class="footer-container">
+            <p>&copy; 2026 Só Eletrônicos Ltda. Todos os direitos reservados.</p>
+            <p>Preços e condições exclusivos para o site.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
